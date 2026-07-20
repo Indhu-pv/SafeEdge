@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80">
+  <rect width="240" height="80" rx="16" fill="#2F5D8C" />
+  <path d="M26 54 L34 22 L42 54 Z" fill="#FFC107" />
+  <rect x="44" y="24" width="16" height="30" rx="8" fill="#FFC107" />
+  <rect x="68" y="18" width="16" height="36" rx="8" fill="#FFC107" />
+  <text x="100" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#FFFFFF">SAFEEDGE</text>
+</svg>
